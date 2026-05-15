@@ -1,0 +1,446 @@
+[
+  {
+    "patient_id": "P00001",
+    "name": "患者1",
+    "age": 53,
+    "gender": "M",
+    "main_diagnosis": "D12.0",
+    "orders": [
+      {
+        "code": "B007",
+        "name": "胸部CT",
+        "category": "exam",
+        "cost": 350.0
+      },
+      {
+        "code": "B001",
+        "name": "血常规",
+        "category": "exam",
+        "cost": 20.0
+      },
+      {
+        "code": "B008",
+        "name": "腹部B超",
+        "category": "exam",
+        "cost": 120.0
+      },
+      {
+        "code": "B006",
+        "name": "心电图",
+        "category": "exam",
+        "cost": 30.0
+      },
+      {
+        "code": "B002",
+        "name": "肝功能全套",
+        "category": "exam",
+        "cost": 80.0
+      },
+      {
+        "code": "C001",
+        "name": "中心静脉穿刺置管",
+        "category": "procedure",
+        "cost": 180.0
+      },
+      {
+        "code": "C002",
+        "name": "导尿",
+        "category": "procedure",
+        "cost": 50.0
+      },
+      {
+        "code": "C003",
+        "name": "胃管置入",
+        "category": "procedure",
+        "cost": 40.0
+      },
+      {
+        "code": "D001",
+        "name": "阑尾切除术",
+        "category": "surgery",
+        "cost": 2500.0
+      },
+      {
+        "code": "D005",
+        "name": "疝修补术",
+        "category": "surgery",
+        "cost": 2200.0
+      },
+      {
+        "code": "D002",
+        "name": "胆囊切除术",
+        "category": "surgery",
+        "cost": 3200.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00002",
+    "name": "患者2",
+    "age": 76,
+    "gender": "M",
+    "main_diagnosis": "I10.0",
+    "orders": [
+      {
+        "code": "A005",
+        "name": "地塞米松 5mg iv",
+        "category": "medication",
+        "cost": 8.0
+      },
+      {
+        "code": "A007",
+        "name": "头孢哌酮 2g ivgtt",
+        "category": "medication",
+        "cost": 35.0
+      },
+      {
+        "code": "A006",
+        "name": "吗啡 10mg im",
+        "category": "medication",
+        "cost": 15.0
+      },
+      {
+        "code": "A008",
+        "name": "左氧氟沙星 0.5g ivgtt",
+        "category": "medication",
+        "cost": 28.0
+      },
+      {
+        "code": "A003",
+        "name": "氯化钾 10ml ivgtt",
+        "category": "medication",
+        "cost": 5.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00003",
+    "name": "患者3",
+    "age": 64,
+    "gender": "M",
+    "main_diagnosis": "I21.0",
+    "orders": [
+      {
+        "code": "A003",
+        "name": "氯化钾 10ml ivgtt",
+        "category": "medication",
+        "cost": 5.0
+      },
+      {
+        "code": "B005",
+        "name": "凝血功能",
+        "category": "exam",
+        "cost": 90.0
+      },
+      {
+        "code": "B006",
+        "name": "心电图",
+        "category": "exam",
+        "cost": 30.0
+      },
+      {
+        "code": "B007",
+        "name": "胸部CT",
+        "category": "exam",
+        "cost": 350.0
+      },
+      {
+        "code": "B008",
+        "name": "腹部B超",
+        "category": "exam",
+        "cost": 120.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00004",
+    "name": "患者4",
+    "age": 45,
+    "gender": "F",
+    "main_diagnosis": "I10.0",
+    "orders": [
+      {
+        "code": "B005",
+        "name": "凝血功能",
+        "category": "exam",
+        "cost": 90.0
+      },
+      {
+        "code": "B002",
+        "name": "肝功能全套",
+        "category": "exam",
+        "cost": 80.0
+      },
+      {
+        "code": "D004",
+        "name": "胃大切术",
+        "category": "surgery",
+        "cost": 4000.0
+      },
+      {
+        "code": "D003",
+        "name": "结肠部分切除术",
+        "category": "surgery",
+        "cost": 4500.0
+      },
+      {
+        "code": "D001",
+        "name": "阑尾切除术",
+        "category": "surgery",
+        "cost": 2500.0
+      },
+      {
+        "code": "D005",
+        "name": "疝修补术",
+        "category": "surgery",
+        "cost": 2200.0
+      },
+      {
+        "code": "D002",
+        "name": "胆囊切除术",
+        "category": "surgery",
+        "cost": 3200.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00005",
+    "name": "患者5",
+    "age": 26,
+    "gender": "F",
+    "main_diagnosis": "N20.0",
+    "orders": [
+      {
+        "code": "C005",
+        "name": "腹腔穿刺",
+        "category": "procedure",
+        "cost": 180.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00006",
+    "name": "患者6",
+    "age": 73,
+    "gender": "M",
+    "main_diagnosis": "D50.0",
+    "orders": [
+      {
+        "code": "C002",
+        "name": "导尿",
+        "category": "procedure",
+        "cost": 50.0
+      },
+      {
+        "code": "C001",
+        "name": "中心静脉穿刺置管",
+        "category": "procedure",
+        "cost": 180.0
+      },
+      {
+        "code": "C003",
+        "name": "胃管置入",
+        "category": "procedure",
+        "cost": 40.0
+      },
+      {
+        "code": "C005",
+        "name": "腹腔穿刺",
+        "category": "procedure",
+        "cost": 180.0
+      },
+      {
+        "code": "C004",
+        "name": "胸腔穿刺",
+        "category": "procedure",
+        "cost": 200.0
+      },
+      {
+        "code": "D003",
+        "name": "结肠部分切除术",
+        "category": "surgery",
+        "cost": 4500.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00007",
+    "name": "患者7",
+    "age": 28,
+    "gender": "M",
+    "main_diagnosis": "B02.0",
+    "orders": [
+      {
+        "code": "C002",
+        "name": "导尿",
+        "category": "procedure",
+        "cost": 50.0
+      },
+      {
+        "code": "C004",
+        "name": "胸腔穿刺",
+        "category": "procedure",
+        "cost": 200.0
+      },
+      {
+        "code": "D004",
+        "name": "胃大切术",
+        "category": "surgery",
+        "cost": 4000.0
+      },
+      {
+        "code": "D002",
+        "name": "胆囊切除术",
+        "category": "surgery",
+        "cost": 3200.0
+      },
+      {
+        "code": "D003",
+        "name": "结肠部分切除术",
+        "category": "surgery",
+        "cost": 4500.0
+      },
+      {
+        "code": "D001",
+        "name": "阑尾切除术",
+        "category": "surgery",
+        "cost": 2500.0
+      },
+      {
+        "code": "D005",
+        "name": "疝修补术",
+        "category": "surgery",
+        "cost": 2200.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00008",
+    "name": "患者8",
+    "age": 61,
+    "gender": "M",
+    "main_diagnosis": "H10.0",
+    "orders": [
+      {
+        "code": "A001",
+        "name": "头孢曲松 1g ivgtt",
+        "category": "medication",
+        "cost": 25.0
+      },
+      {
+        "code": "A008",
+        "name": "左氧氟沙星 0.5g ivgtt",
+        "category": "medication",
+        "cost": 28.0
+      },
+      {
+        "code": "B006",
+        "name": "心电图",
+        "category": "exam",
+        "cost": 30.0
+      },
+      {
+        "code": "C004",
+        "name": "胸腔穿刺",
+        "category": "procedure",
+        "cost": 200.0
+      },
+      {
+        "code": "C002",
+        "name": "导尿",
+        "category": "procedure",
+        "cost": 50.0
+      },
+      {
+        "code": "C003",
+        "name": "胃管置入",
+        "category": "procedure",
+        "cost": 40.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00009",
+    "name": "患者9",
+    "age": 30,
+    "gender": "M",
+    "main_diagnosis": "N10.0",
+    "orders": [
+      {
+        "code": "A008",
+        "name": "左氧氟沙星 0.5g ivgtt",
+        "category": "medication",
+        "cost": 28.0
+      },
+      {
+        "code": "A007",
+        "name": "头孢哌酮 2g ivgtt",
+        "category": "medication",
+        "cost": 35.0
+      },
+      {
+        "code": "A006",
+        "name": "吗啡 10mg im",
+        "category": "medication",
+        "cost": 15.0
+      },
+      {
+        "code": "A001",
+        "name": "头孢曲松 1g ivgtt",
+        "category": "medication",
+        "cost": 25.0
+      },
+      {
+        "code": "C002",
+        "name": "导尿",
+        "category": "procedure",
+        "cost": 50.0
+      },
+      {
+        "code": "C004",
+        "name": "胸腔穿刺",
+        "category": "procedure",
+        "cost": 200.0
+      },
+      {
+        "code": "D002",
+        "name": "胆囊切除术",
+        "category": "surgery",
+        "cost": 3200.0
+      },
+      {
+        "code": "D001",
+        "name": "阑尾切除术",
+        "category": "surgery",
+        "cost": 2500.0
+      },
+      {
+        "code": "D005",
+        "name": "疝修补术",
+        "category": "surgery",
+        "cost": 2200.0
+      },
+      {
+        "code": "D004",
+        "name": "胃大切术",
+        "category": "surgery",
+        "cost": 4000.0
+      }
+    ]
+  },
+  {
+    "patient_id": "P00010",
+    "name": "患者10",
+    "age": 79,
+    "gender": "M",
+    "main_diagnosis": "N17.0",
+    "orders": [
+      {
+        "code": "B007",
+        "name": "胸部CT",
+        "category": "exam",
+        "cost": 350.0
+      }
+    ]
+  }
+]

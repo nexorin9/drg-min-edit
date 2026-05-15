@@ -1,0 +1,10 @@
+{
+  "orders": [
+    {"code": "A001", "name": "头孢曲松 1g ivgtt", "category": "medication", "cost": 25.0},
+    {"code": "A002", "name": "奥美拉唑 40mg iv", "category": "medication", "cost": 18.0},
+    {"code": "B001", "name": "血常规", "category": "exam", "cost": 20.0},
+    {"code": "B002", "name": "肝功能全套", "category": "exam", "cost": 80.0},
+    {"code": "C001", "name": "中心静脉穿刺置管", "category": "procedure", "cost": 180.0},
+    {"code": "D001", "name": "阑尾切除术", "category": "surgery", "cost": 2500.0}
+  ]
+}

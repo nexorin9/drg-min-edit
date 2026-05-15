@@ -1,0 +1,36 @@
+# DRG-MinEdit 项目进度
+
+## 完成状态
+
+- [x] 项目目录结构创建
+- [x] 数据模拟层 (data_simulator.py)
+- [x] DRG规则引擎 (drg_rules.py)
+- [x] CSP求解器 (csp_solver.py)
+- [x] 结果解释器 (interpreter.py)
+- [x] Rich彩色UI (rich_ui.py)
+- [x] CLI入口 (cli.py)
+- [x] 单元测试
+- [x] 示例数据
+- [x] 文档 (README.md, CHANGELOG.md)
+
+## 核心模块
+
+1. DataSimulator - 模拟患者和医嘱数据
+2. DRGRuleEngine - DRG分组规则逆向建模
+3. CSPSolver - 约束求解器(Z3)
+4. Interpreter - 结果解释
+5. RichUI - 彩色CLI输出
+
+## 使用方法
+
+```bash
+python -m src.cli --demo
+python -m src.cli --batch 10 --target-drg FR19
+```
+
+## 技术栈
+
+- Python 3.8+
+- z3-solver (约束求解)
+- Rich (彩色输出)
+- pytest (测试)
